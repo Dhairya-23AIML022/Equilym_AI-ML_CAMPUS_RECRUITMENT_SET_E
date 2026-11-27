@@ -1,0 +1,11 @@
+{
+  "selected_model": "Logistic Regression (balanced)",
+  "decision_threshold": 0.5,
+  "test_rows": 824,
+  "accuracy": 0.8337378640776699,
+  "precision_yes": 0.3422818791946309,
+  "recall_yes": 0.5666666666666667,
+  "f1_yes": 0.42677824267782427,
+  "roc_auc": 0.7598849530729641,
+  "average_precision": 0.40910161515420834
+}
